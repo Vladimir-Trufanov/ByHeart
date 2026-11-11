@@ -9,10 +9,6 @@
 
 ### [DISPLAYS, OLED и другие дисплеи](displays/displays.md)
 
-### [ESP32-CAM, библиотека и примеры для версии 1.0.6](esp32v106/ESP32v106.md)
-
-### [FRITZING, как пользоваться, примеры и библиотеки](fritzing/Fritzing.md)
-
 ### [MYHEART, примеры и эксперименты для души, для сердца](myheart/MyHeart.md)
 
 ### [LEDS, светодиоды и ленты](leds/leds.md)
